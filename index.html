@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Altura Cowork</title>
     <meta name="description" content="Altura Cowork - Espacio de coworking en Medellín">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -30,23 +33,43 @@
             }
         }
     </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .focus-visible{
+            outline: 2px solid #FFB347;
+            outline-offset: 3px;
+        }
+        input:invalid:not(:placeholder-shown){
+            border-color: #FF6B6B;
+        }
+        .email-error{
+            display: none;
+            color:#FF6B6B;
+            font-size: 0.75rem;
+            margin-top: 0.25rem;
+        }
+        input:invalid:not(:placeholder-shown) + .email-error{
+            display: block;
+        }
+        .hero-background{
+            background-image:
+            radial-gradient(circle at 50% 0%, rgba(255, 179, 71,0,0.25), transparent 60%),
+            repeating-radial-gradient(135deg, rgba(255,255,255,0.04) 0 1px, transparent 1px 28px);
+        }
+    </style>
 
 </head>
-<body>
-    <header id="home">
-        <div>
-            <a href="#home">
-                Altura <span>Cowork</span>
+<body class=" bg-fondo fonst-sans text-texto">
+    <header id="home" class="sticky top-0 z-10 bg-fondo">
+        <div class="mx-auto flex max-w-6xl items-center justify-between p-4">
+            <a href="#home"class="text-xl font-bold">
+                Altura <spanclass="text-sm text-acento">Cowork</span>
             </a>
-            <detail>
-                <summary>
+            <details class="md-hidden">
+                <summary class="cursor-pointer rounded-boton border border-acento px-4 py-2">
                     Menú
                 </summary>
-                <nav>
-                    <ul>
+                <nav aria-label="Menu principal" class="absolute left-0 w-full bg-fondo p-4">
+                    <ul class="flex flex-col gap-3 ">
                         <li><a href="#home">Inicio</a></li>
                         <li><a href="#about">Nosotros</a></li>
                         <li><a href="#spaces">Espacios</a></li>
@@ -55,44 +78,48 @@
                         <li><a href="#pricing">Precios</a></li>
                     </ul>
                 </nav>
-            </detail>
+            </details>
         </div>        
     </header>
     <main>
-        <section class="hero">
-            <div>
-                <h1>Espacios que impulsan tu forma de trabajar</h1>
-                <p>
+        <section class="hero-background py-24 text-center">
+            <div class="mx-auto max-w-3xl px-4">
+                <h1 class="text 4xl font-bold leading-tight md:text-6xl"><span class="text-acento">Espacios que impulsan</span> tu forma de trabajar</h1>
+                <p class="mx-auto mt-5 max-w-xl text-secundario">
                     Escritorios, oficinas y salas listas para que tu equipo se concentre, se reuna y crezca sin preocuparse por nada mas.
                 </p>
-                <form>
-                    <div>
-                        <label></label>
-                        <input type="email" placeholder="Correo electrónico">
-                        <p>Escribe un correo válido</p>
+                <form action="#home"class="mx-auto mt-8 flex max-w-lg flex-col gap-3 sm-flex-row">
+                    <div class="flex-1">
+                        <label for="email-hero" class="sr-only">Correo electrónico</label>
+                        <input id="email-hero" name="email" type="email" required autocomplete="email" placeholder="tucorreo@ejemplo.com" 
+                        class="min-h-11 w-full rounded-boton border border-white/20 bg-tarjeta px-5">
+                        <p class="email-error text-red-500">
+                            Escribe un correo válido
+                        </p>
                     </div>
-                    <button>
+                    <button type="submit" class="min-h-11 rounded-boton bg-acento px-6 fonr-semibold text-fondo hover:brightness-110">
                         Reservar visita
                     </button>    
                 </form>               
             </div>
         </section>
-        <section id="about">
-            <div>
+        <section id="about" class="scroll-mt-24 py-16">
+            <div class="mx-auto grid max-w-6xl items-center gap-10 px-4 md:grid-cols-2">
                 <div>
-                    <h2>Nosotros</h2>
-                    <p>
+                    <h2 class="font-semibold text-acento">Nosotros</h2>
+                    <p class="mt-2 text-3xl font-semibold">
                         Altura Cowork es un espacio de coworking en Medellín que ofrece un ambiente profesional y colaborativo para emprendedores, freelancers y empresas. Nuestro objetivo es proporcionar un lugar donde las ideas puedan florecer y los negocios puedan crecer.
                     </p>
-                    <p>
+                    <p class="mt-4 text-secundario">
                         Tenemos tres sedes en El Poblado,Laureles y Envigado con internet
                         de fibra, cafe de origen y comunidad. Llegas con tu portatil y nosotros nos encargamos del resto.
                     </p>
-                    <a href="#spaces">
+                    <a href="#spaces" class="mt-6 inline-block rounded-boton bg-acento px-6 py-3 font-semibold text-fondo hover:brightness-110">
                         Ver espacios
                     </a>
                 </div>
-                <img>
+                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80"
+                alt="Espacio de coworking con personas trabajando" width="900" height="600" class="w-full rounded-tarjeta object-cover">
             </div>    
         </section>
         <section id="spaces">
