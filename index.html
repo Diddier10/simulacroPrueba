@@ -14,11 +14,11 @@
             theme: {
                 extend:{
                     colors:{
-                        fondo: "0F1720",
+                        fondo: "#0F1720",
                         tarjeta: "#1A2535",
                         pie: "#131D2A",
                         acento: "#FFB347",
-                        texto:"FFFFFF",
+                        texto:"#FFFFFF",
                         secundario:"#94A3B8",
                         error: "#FF6B6B"
                     },
@@ -52,19 +52,19 @@
         }
         .hero-background{
             background-image:
-            radial-gradient(circle at 50% 0%, rgba(255, 179, 71,0,0.25), transparent 60%),
+            radial-gradient(circle at 50% 0%, rgba(255, 179, 71,0.25), transparent 60%),
             repeating-radial-gradient(135deg, rgba(255,255,255,0.04) 0 1px, transparent 1px 28px);
         }
     </style>
 
 </head>
-<body class=" bg-fondo fonst-sans text-texto">
+<body class=" bg-fondo font-sans text-texto">
     <header id="home" class="sticky top-0 z-10 bg-fondo">
         <div class="mx-auto flex max-w-6xl items-center justify-between p-4">
             <a href="#home"class="text-xl font-bold">
-                Altura <spanclass="text-sm text-acento">Cowork</span>
+                Altura <span class="text-sm text-acento">Cowork</span>
             </a>
-            <details class="md-hidden">
+            <details class="md:hidden">
                 <summary class="cursor-pointer rounded-boton border border-acento px-4 py-2">
                     Menú
                 </summary>
@@ -84,11 +84,11 @@
     <main>
         <section class="hero-background py-24 text-center">
             <div class="mx-auto max-w-3xl px-4">
-                <h1 class="text 4xl font-bold leading-tight md:text-6xl"><span class="text-acento">Espacios que impulsan</span> tu forma de trabajar</h1>
+                <h1 class="text-4xl font-bold leading-tight md:text-6xl"><span class="text-acento">Espacios que impulsan</span> tu forma de trabajar</h1>
                 <p class="mx-auto mt-5 max-w-xl text-secundario">
                     Escritorios, oficinas y salas listas para que tu equipo se concentre, se reuna y crezca sin preocuparse por nada mas.
                 </p>
-                <form action="#home"class="mx-auto mt-8 flex max-w-lg flex-col gap-3 sm-flex-row">
+                <form action="#home"class="mx-auto mt-8 flex max-w-lg flex-col gap-3 sm:flex-row">
                     <div class="flex-1">
                         <label for="email-hero" class="sr-only">Correo electrónico</label>
                         <input id="email-hero" name="email" type="email" required autocomplete="email" placeholder="tucorreo@ejemplo.com" 
@@ -97,7 +97,7 @@
                             Escribe un correo válido
                         </p>
                     </div>
-                    <button type="submit" class="min-h-11 rounded-boton bg-acento px-6 fonr-semibold text-fondo hover:brightness-110">
+                    <button type="submit" class="min-h-11 rounded-boton bg-acento px-6 font-semibold text-fondo hover:brightness-110">
                         Reservar visita
                     </button>    
                 </form>               
@@ -127,7 +127,7 @@
                 <div>
                     <p class="font-semibold text-acento">Espacios</p>
                     <h2 class="mt-2 text-3xl font-semibold">Planes para cada etapa de tu equipo</h2>
-                    <p clas="mt-4 text-secundario">
+                    <p class="mt-4 text-secundario">
                         Freelancers, startups y equipos remotos ya trabajan con nosotros todos los dias
                     </p>
                 </div>
@@ -168,14 +168,14 @@
                 <div>
                     <h2 class="text-2xl font-semibold">¿Quieres conocer Altura?</h2>
                     <p class="mt-2 text-secundario">Suscríbete a nuestro boletín y recibe eventos, promociones y novedades de la comunidad.</p>
-                    <form action="faq" class="mt-5 flex flex-col gap-3 sm:flex-row">
+                    <form action="#faq" class="mt-5 flex flex-col gap-3 sm:flex-row">
                         <div class="flex-1">
                             <label for="email-news" class="sr-only">Correo Electronico</label>
                             <input id="email-news" name="email" type="email" required autocomplete="email" placeholder="tucorreo@ejemplo.com"
                             class="min-h-11 rounded-boton border border-white/20 bg-tarjeta px-5">
                             <p class="email-error">Escribe un correo válido</p>
                         </div>
-                        <button type="submit"class=min-h-11 rounded-boton bg-acento px-6 font-semibold text-fondo>
+                        <button type="submit"class="min-h-11 rounded-boton bg-acento px-6 font-semibold text-fondo">
                             Suscribirme
                         </button>
                     </form>
@@ -205,9 +205,9 @@
                 </div>
                 <nav aria-label="Indicadores de opiniones" class="mt-3 md:hidden">
                     <ul class="flex justify-center gap-4">
-                        <li><a href="testimonial-1" aria-label="Ver opinion 1" class="rounded-full bg-tarjeta px-4 py-3">1</a></li>
-                        <li><a href="testimonial-2" aria-label="Ver opinion 2" class="rounded-full bg-tarjeta px-4 py-3">2</a></li>
-                        <li><a href="testimonial-3" aria-label="Ver opinion 3" class="rounded-full bg-tarjeta px-4 py-3">3</a></li>
+                        <li><a href="#testimonial-1" aria-label="Ver opinion 1" class="rounded-full bg-tarjeta px-4 py-3">1</a></li>
+                        <li><a href="#testimonial-2" aria-label="Ver opinion 2" class="rounded-full bg-tarjeta px-4 py-3">2</a></li>
+                        <li><a href="#testimonial-3" aria-label="Ver opinion 3" class="rounded-full bg-tarjeta px-4 py-3">3</a></li>
                     </ul>
                 </nav>
             </div>
