@@ -122,59 +122,60 @@
                 alt="Espacio de coworking con personas trabajando" width="900" height="600" class="w-full rounded-tarjeta object-cover">
             </div>    
         </section>
-        <section id="spaces">
-            <div>
+        <section id="spaces" class="scroll-mt-24 py-16">
+            <div class="mx-auto grid max-w-6xl gap-10 px-4 md:grid-cols-2">
                 <div>
-                    <p>Espacios</p>
-                    <h2>Planes para cada etapa de tu equipo</h2>
-                    <p>
+                    <p class="font-semibold text-acento">Espacios</p>
+                    <h2 class="mt-2 text-3xl font-semibold">Planes para cada etapa de tu equipo</h2>
+                    <p clas="mt-4 text-secundario">
                         Freelancers, startups y equipos remotos ya trabajan con nosotros todos los dias
                     </p>
                 </div>
-                <ul>
-                    <li>
-                        <h3>Escritorio flexible</h3>
-                        <p>Elige cualquier puesto libre y trabaja el día que quieras.</p>
+                <ul class="flex flex-col gap-4">
+                    <li class="rounded-tarjeta bg-tarjeta p-5">
+                        <h3 class="font-semibold">Escritorio flexible</h3>
+                        <p class="mt-2 text-secundario">Elige cualquier puesto libre y trabaja el día que quieras.</p>
                     </li>
-                    <li>
-                        <h3>Oficina privada</h3>
-                        <p>n espacio cerrado para tu equipo, con llave y mobiliario incluido.</p>
+                    <li class="rounded-tarjeta bg-tarjeta p-5">
+                        <h3 class="font-semibold">Oficina privada</h3>
+                        <p class="mt-2 text-secundario">Un espacio cerrado para tu equipo, con llave y mobiliario incluido.</p>
                     </li>
-                    <li>
-                        <h3>Salas de reunion</h3>
-                        <p>Resérvalas por horas, con pantalla y videollamada listas.</p>
+                    <li class="rounded-tarjeta bg-tarjeta p-5">
+                        <h3 class="font-semibold">Salas de reunion</h3>
+                        <p class="mt-2 text-secundario">Resérvalas por horas, con pantalla y videollamada listas.</p>
                     </li>
                 </ul>        
             </div>
 
         </section>
-        <section>
-            <div>
+        <section id="faq" class="scroll-mt-24 py-16">
+            <div class="mx-auto grid max-w-6xl gap-12 px-4 md:grid-cols-2">
                 <div>
-                    <h2>Preguntas frecuentes</h2>
-                    <details>
-                        <summary>¿Puedo visitar antes de pagar?</summary>
-                        <p>Sí. Reserva una visita gratis y trabaja un día completocon nosotros.</p>
+                    <h2 class="text-3xl font-semibold">Preguntas frecuentes</h2>
+                    <details class="border-b border-white/20 py-4">
+                        <summary class="cursor-pointer font-semibold">¿Puedo visitar antes de pagar?</summary>
+                        <p class="mt-2 text-secundario">Sí. Reserva una visita gratis y trabaja un día completocon nosotros.</p>
                     </details>
-                    <details>
-                        <summary>¿Qué incluye la membresía?</summary>
-                        <p>Internet, café, impresión básica, lockers y acceso aeventos de la comunidad</p>
+                    <details class="border-b border-white/20 py-4">
+                        <summary class="cursor-pointer font-semibold">¿Qué incluye la membresía?</summary>
+                        <p class="mt-2 text-secundario">Internet, café, impresión básica, lockers y acceso aeventos de la comunidad</p>
                     </details>
-                    <details>
-                        <summary>¿Puedo cambiar de plan?</summary>
-                        <p>Claro. Puedes subir o bajar de plan cada mes sin penalidad.</p>
+                    <details class="border-b border-white/20 py-4">
+                        <summary class="cursor-pointer font-semibold">¿Puedo cambiar de plan?</summary>
+                        <p class="mt-2 text-secundario">Claro. Puedes subir o bajar de plan cada mes sin penalidad.</p>
                     </details>
                 </div>
                 <div>
-                    <h2>¿Quieres conocer Altura?</h2>
-                    <p>Suscríbete a nuestro boletín y recibe eventos, promociones y novedades de la comunidad.</p>
-                    <form>
-                        <div>
-                            <label></label>
-                            <input type="email" placeholder="Correo electrónico">
-                            <p>Escribe un correo válido</p>
+                    <h2 class="text-2xl font-semibold">¿Quieres conocer Altura?</h2>
+                    <p class="mt-2 text-secundario">Suscríbete a nuestro boletín y recibe eventos, promociones y novedades de la comunidad.</p>
+                    <form action="faq" class="mt-5 flex flex-col gap-3 sm:flex-row">
+                        <div class="flex-1">
+                            <label for="email-news" class="sr-only">Correo Electronico</label>
+                            <input id="email-news" name="email" type="email" required autocomplete="email" placeholder="tucorreo@ejemplo.com"
+                            class="min-h-11 rounded-boton border border-white/20 bg-tarjeta px-5">
+                            <p class="email-error">Escribe un correo válido</p>
                         </div>
-                        <button>
+                        <button type="submit"class=min-h-11 rounded-boton bg-acento px-6 font-semibold text-fondo>
                             Suscribirme
                         </button>
                     </form>
